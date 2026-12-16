@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "documentary_agent",
+      "front_man": "documentary_director",
+      "aliases": [
+        "documentary_agent",
+        "documentary_director"
+      ],
+      "url": "documentary_agent"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Documentary Agent — Turn any topic into a cinematic documentary script. Three AI agents collaborate: a Historian, a Script Writer, and a Director.">
+    <title>Documentary Agent</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <a class="brand" href="#">
+          <span class="brand-icon">&#9654;</span>
+          <span class="brand-name">Documentary<strong>Agent</strong></span>
+        </a>
+        <nav>
+          <a href="#how-it-works">How it works</a>
+          <a href="#examples">Examples</a>
+          <a href="#assistant">Create</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow">Powered by three AI agents</p>
+          <h1>Turn any topic into a<br><span class="accent">cinematic documentary</span></h1>
+          <p class="hero-sub">Type a subject. The Historian researches it. The Script Writer crafts the narration. The Director presents your film.</p>
+          <a href="#assistant" class="cta-button">Create a Documentary</a>
+        </div>
+        <div class="hero-film-strip">
+          <div class="frame"></div>
+          <div class="frame active"></div>
+          <div class="frame"></div>
+          <div class="frame"></div>
+          <div class="frame"></div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="how-it-works">
+        <h2>Three agents. One film.</h2>
+        <div class="agents-grid">
+          <div class="agent-card">
+            <div class="agent-icon">&#128269;</div>
+            <h3>The Historian</h3>
+            <p>Researches the topic. Builds a timeline, identifies key figures, finds the dramatic turning points that make a documentary come alive.</p>
+          </div>
+          <div class="agent-card arrow">&#8594;</div>
+          <div class="agent-card">
+            <div class="agent-icon">&#9998;</div>
+            <h3>The Script Writer</h3>
+            <p>Takes the research and crafts cinematic narration — five chapters, fifteen scenes, each written to be spoken aloud in front of moving images.</p>
+          </div>
+          <div class="agent-card arrow">&#8594;</div>
+          <div class="agent-card">
+            <div class="agent-icon">&#127909;</div>
+            <h3>The Director</h3>
+            <p>Coordinates the team, presents the finished script, and invites you to refine, expand, or begin a new film.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="examples" class="examples">
+        <h2>What can you create?</h2>
+        <div class="examples-grid" id="examples-grid">
+          <button class="example-topic" data-topic="Write a documentary about Alan Turing">Alan Turing</button>
+          <button class="example-topic" data-topic="Write a documentary about the Silk Road">The Silk Road</button>
+          <button class="example-topic" data-topic="Write a documentary about Marie Curie">Marie Curie</button>
+          <button class="example-topic" data-topic="Write a documentary about the construction of the Panama Canal">The Panama Canal</button>
+          <button class="example-topic" data-topic="Write a documentary about the Great Wall of China">The Great Wall</button>
+          <button class="example-topic" data-topic="Write a documentary about Nikola Tesla">Nikola Tesla</button>
+          <button class="example-topic" data-topic="Write a documentary about the Apollo 11 moon landing">Apollo 11</button>
+          <button class="example-topic" data-topic="Write a documentary about Leonardo da Vinci">Leonardo da Vinci</button>
+          <button class="example-topic" data-topic="Write a documentary about the Amazon rainforest">The Amazon</button>
+        </div>
+      </section>
+
+      <section id="script-output" class="script-output" hidden>
+        <div class="script-header">
+          <span class="script-label">Generated Documentary Script</span>
+          <button id="copy-script" class="copy-btn">Copy Script</button>
+        </div>
+        <div id="script-content" class="script-content"></div>
+      </section>
+
+      <section id="assistant" class="assistant">
+        <h2>Create Your Documentary</h2>
+        <p>Name any person, place, event, or idea. The agents will research it and write your cinematic script.</p>
+        <p class="assistant-note">Your messages are sent to the LLM provider you choose in the settings below. No data is stored on this server.</p>
+        <p id="assistant-status" role="status">Loading the agent network&#8230; If this message stays, check the AI model settings below.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>&#9881; AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="about-inner">
+          <h2>About Documentary Agent</h2>
+          <p>Documentary Agent is an open agentic website built for the <strong>Open Agentic Web Challenge</strong> by Cognizant, MIT Media Lab (Project NANDA), and Mozilla Otari.</p>
+          <p>It demonstrates multi-agent collaboration on a creative task: three specialized AI agents pass information between themselves to produce a finished cinematic documentary script from a single user prompt.</p>
+          <p>Built by <strong>JudyFan &amp; Arlo Films</strong> — an independent documentary studio that has created over 70 AI-assisted documentary films covering history, science, and culture around the world.</p>
+          <p><em>"We hold up a light and show people what a human being can be at their very best."</em></p>
+          <p><a href="https://github.com/judyfan-arlo/documentary-agent" class="github-link">View source on GitHub</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Documentary Agent &middot; Built for the Open Agentic Web Challenge &middot; <a href="agent-manifest.json">Agent Manifest</a> &middot; <a href="https://cognizant-agenticweb.devpost.com/">Hackathon</a></p>
+    </footer>
+  </body>
+</html>

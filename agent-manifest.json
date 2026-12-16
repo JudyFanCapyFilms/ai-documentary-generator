@@ -1,0 +1,81 @@
+{
+  "brand": "Documentary Agent",
+  "networks": [
+    {
+      "name": "documentary_agent",
+      "front_man": "documentary_director",
+      "hocon": "./documentary.network.json",
+      "description": "Turn any topic into a cinematic documentary script. Three AI agents collaborate: a Historian researches the subject, a Script Writer crafts the narration, and the Director presents the finished film.",
+      "tags": [
+        "agentified-website",
+        "documentary",
+        "creative-writing",
+        "education",
+        "history"
+      ],
+      "sample_queries": [
+        "Write a documentary about Alan Turing",
+        "Create a documentary about the Silk Road",
+        "Make a documentary about Marie Curie",
+        "Write a documentary about the Panama Canal",
+        "Create a documentary about the Great Wall of China",
+        "Write a documentary about Nikola Tesla"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://openrouter.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": [],
+    "note": "Open to all agent sites."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "documentary_agent",
+    "front_man": "documentary_director",
+    "available": false,
+    "reason": "Static bundle; MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#c9a84c"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "documentary_agent",
+        "front_man": "documentary_director",
+        "aliases": [
+          "documentary_agent",
+          "documentary_director"
+        ],
+        "url": "documentary_agent"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "website_save_script",
+      "website_get_examples"
+    ]
+  }
+}

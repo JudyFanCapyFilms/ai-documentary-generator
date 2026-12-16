@@ -1,0 +1,16 @@
+{
+  "brand": "Documentary Agent Bridge",
+  "networks": [
+    {
+      "name": "documentary_agent_bridge",
+      "front_man": "documentary_director",
+      "hocon": "../documentary.network.json",
+      "description": "Bridge agent network for Documentary Agent.",
+      "tags": ["bridge"]
+    }
+  ],
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true
+  }
+}
