@@ -7,7 +7,7 @@
 
 export async function registerActions(actions) {
   actions.register({
-    name: "website_save_script",
+    name: "save_script",
     description: "Save and display the generated documentary script on the page. Call this once the full script is written.",
     effect: "write",
     inputSchema: {
@@ -29,7 +29,7 @@ export async function registerActions(actions) {
   });
 
   actions.register({
-    name: "website_get_examples",
+    name: "get_examples",
     description: "Get a list of example documentary topics to suggest to the visitor. Call this when the visitor needs inspiration.",
     effect: "read",
     inputSchema: {

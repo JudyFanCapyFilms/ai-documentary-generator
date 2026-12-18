@@ -74,8 +74,8 @@
     "module": "./site-actions.js",
     "bridge": "./bridge/action-bridge.html",
     "agentTools": [
-      "website_save_script",
-      "website_get_examples"
+      "save_script",
+      "get_examples"
     ]
   }
 }
